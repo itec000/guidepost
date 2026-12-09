@@ -1,5 +1,5 @@
 {
- "generatedOn": "2026-12-08",
+ "generatedOn": "2026-12-09",
  "programs": [
   {
    "id": 2,
@@ -755,7 +755,7 @@
    "period": "2026-12-22 9:30〜11:45（1回）",
    "deadlineText": "46364",
    "deadline": "2026-12-08",
-   "status": "open",
+   "status": "closed",
    "cost": "記載なし",
    "area": "明治安田生命本社ビル（東京都千代田区丸の内2-1-1）",
    "region": "東京都",
